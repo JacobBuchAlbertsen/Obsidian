@@ -50,5 +50,58 @@ Det er vigtigt at skelne imellem en Duel-core og en SIMD.
 Evt se [[Amdahl’s law]].
 
 # Processing Architecture
+Processing Arkitektur beskriver hvordan flere CPU'er tilgår hukommelse og kommuniker med hinanden. Her er der tre typer  **SMP**, **NUMA** og **Clustered system**
+
+## tdlr
+- SMP = Flere CPU'er, Fælles RAM.
+- NUMA = Lokal RAM + adgang til andres RAM.
+- Cluster = Flere selvstændige computere, der samarbejder.
+
+## SMP
+ SMP eller **S**ymmetric **M**ulti**P**rocessing bygger på flere CPU'er har adgang til den samme RAM, hver CPU her sin egen cache som ses i slidet. Her kører CPU'erne typisk på det samme operativsystem.
+
+CPU'erne kan læse på sammetid fra RAM'ene, det betyder de kan arbejde parrellet. Dog er der en ulempe ved denne løsning hvis mange processorer prøver at tilgå den samme hukommelse på sammetid kan der ske Memory Contention. Dette resultere ydeevnen, da processorene kommer i "kø".
+
+## NUMA
+**N**on-**U**niform **M**emory **A**ccess. hvis man ser på slidet kan vi se, at alle CPU'er har deres egen tilknuttede RAM. Samt har de en relationen imellem hver CPU. Dette gør at alle CPU'er kan tilgå deres lokale- og fjern-hukommelse.
+
+Dette skaber et scenarie hvor en f.eks. CPU 1 kan tilgå sin lokale hukommelse meget hurtigt, samt kan den også tilgå hukommelsen fra CPU 2, dette er dog ikke ligeså hurtigt som den lokale hukommelse. 
+
+Denne form for opbygning fungere godt i større systemer med flere CPU'erne da det reducerer konkurrencen om hukommelse adgang. 
+
+**Eksempel:**
+
+- CPU 1 har sin egen lokale RAM.
+- CPU 2 har sin egen lokale RAM.
+
+Hvis CPU 1 skal læse fra sin egen RAM, går det hurtigt.
+Hvis CPU 1 skal læse fra CPU 2's RAM, skal data overføres via forbindelsen mellem CPU'erne.
+
+## Clustered System
+Et Clustered System består af flere selvstændige computere, som er forbundet via et netværk.
+
+Hver computer kaldes en **Node**.
+
+- Hver node har sin egen CPU og RAM.
+- Hver node har typisk sit eget operativsystem.
+- Noderne kommunikerer via et netværk.
+- Opgaver kan fordeles mellem flere noder.
+
+**Eksempel:**
+
+Et system med fire Raspberry Pi'er kunne se sådan her ud, når der skal laves beregninger.
+
+1. Raspberry Pi 1 udfører beregning A.
+2. Raspberry Pi 2 udfører beregning B.
+3. Raspberry Pi 3 udfører beregning C.
+4. Raspberry Pi 4 udfører beregning D.
+
+Resultaterne kan derefter samles.
+
+Det er et eksempel på parallel computing i et cluster.
+
+**Ulempe:**
+
+Kommunikation mellem noderne foregår via netværket, hvilket typisk er langsommere end kommunikation mellem CPU'er i samme computer.
 
 ![[01.1b-SW3SYS-Introduction-to-Computing-Systems-3.pdf#page=8]]
