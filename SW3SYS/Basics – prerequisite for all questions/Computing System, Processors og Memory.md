@@ -40,7 +40,15 @@ CPU'en kan kun tilgå registre og main memory direkte. Alt andet skal først loa
 ![[01.1b-SW3SYS-Introduction-to-Computing-Systems-3.pdf#page=6]]
 
 # Processors
+Slidet under forklare meget sig selv. Det vigtige takeaway er at en Processor med flere Cores har muligheden for at udføre opgaver parallelt  med hinanden. 
+
+Det er vigtigt at skelne imellem en Duel-core og en SIMD. 
+- En multicore kan udføre forskellige intruktuioner samtidig.
+- En SIMD udføre den samme instruktion på flere forskellige dataelementer samtidigt. 
 ![[01.1b-SW3SYS-Introduction-to-Computing-Systems-3.pdf#page=7]]
 
+Evt se [[Amdahl’s law]].
+
 # Processing Architecture
+
 ![[01.1b-SW3SYS-Introduction-to-Computing-Systems-3.pdf#page=8]]
