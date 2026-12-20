@@ -23,7 +23,14 @@ Begge processer arbejder altså med det samme hukommelsesområde.
 - Man skal selv oprette og administrere den delte hukommelse.
 - Processerne skal synkroniseres.
 
+**Synkronisering**
+
+Problemet opstår når proces A og B begge forsøger at ændre den samme variable samtidig. 
+
+Her opstår det der kaldes en **Race Condition** hvor resultatet afhænger af rækkefølgen processerne udfører deres instruktioner i. 
+
+Dette kan løses via **Mutex** f.eks. se 
 ## Message passing
-Se [[Message Passing]] for mere.
+Se [[7. Message Passing & Queues]] for mere.
 
 ![[02.1-Process-Management.pdf#page=13]]
