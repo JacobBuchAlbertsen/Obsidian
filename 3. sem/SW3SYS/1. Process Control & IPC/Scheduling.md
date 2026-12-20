@@ -23,8 +23,33 @@ Jo lavere nice nummer, desto højere prioritet
 Proces A får cirka 75 % af CPU-tiden, mens proces B får cirka 25 %.
 
 Det skyldes, at en forskel på 5 i Nice Number svarer til cirka 3 gange så stor vægt i CFS.
-### vruntime
+### VRT
+Virtual runtime er et mål for hvor meget CPU tid en proces har brugt, som er justeret efter processens Nice nummer. 
 
+**1. Eksempel**
+
+| Proces        | Faktisk CPU-tid | Virtual Runtime |
+| ------------- | --------------- | --------------- |
+| A (Nice = 0)  | 10 ms           | 10 ms           |
+| B (Nice = +5) | 10 ms           | Ca. 30 ms       |
+
+Selvom begge processer har kørt i **10 ms**, har proces B fået en højere Virtual Runtime.
+
+**2. Eksempel**
+
+| Proces | Nice | Virtual Runtime |
+| ------ | ---- | --------------- |
+| A      | 0    | 20 ms           |
+| B      | +5   | 15 ms           |
+| C      | 0    | 30 ms           |
+
+Hvilken proces vælger CFS?
+
+**Proces B**, fordi den har den laveste Virtual Runtime (15 ms).
+
+Selvom B har en lavere prioritet end A og C, har den stadig den laveste Virtual Runtime.
+Når B kører, stiger dens Virtual Runtime hurtigt på grund af dens Nice Number.
+På et tidspunkt vil en anden proces have den laveste Virtual Runtime og dermed blive prioriteret.
 
 ![[03.2b-cpu-scheduling-1.pdf#page=6]]
 ![[03.2b-cpu-scheduling-1.pdf#page=7]]
