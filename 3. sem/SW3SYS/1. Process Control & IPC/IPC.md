@@ -1,5 +1,29 @@
 # IPC
-Inter Process Communication.
-Processer er som udgangspunkt uafhængige og deler ikke hukommelse. De kan være kooperative for at dele information, få speedup eller opnå modularitet. Til det findes to modeller.
+Hvad er Inter Process Communication?
+Normalt har hver proces sit eget virtuelle hukommelsesområde. Det betyder, at **proces A ikke bare kan læse eller ændre variabler i proces B**. Men nogle gange har processer brug for at samarbejde.
 ![[02.1-Process-Management.pdf#page=12]]
+## Shared memory
+Ved Shared Memory får to eller flere processer adgang til det samme område i hukommelsen.
+
+**Eksempel**
+1. Proces A skriver tallet `25` i Shared Memory.
+2. Proces B læser tallet `25` fra Shared Memory.
+3. Proces B kan nu bruge værdien.
+
+Begge processer arbejder altså med det samme hukommelsesområde.
+
+**Fordele:**
+
+- Meget hurtig kommunikation.
+- Data behøver ikke kopieres mellem processerne for hver overførsel.
+- Begge processer kan læse og skrive.
+
+**Ulemper:**
+
+- Man skal selv oprette og administrere den delte hukommelse.
+- Processerne skal synkroniseres.
+
+## Message passing
+Se [[Message Passing]] for mere.
+
 ![[02.1-Process-Management.pdf#page=13]]
