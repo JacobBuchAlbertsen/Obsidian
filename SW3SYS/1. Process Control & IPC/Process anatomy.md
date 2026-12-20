@@ -1,0 +1,2 @@
+Et Program er en fil med instruktioner. En process er et program der er i udførelse.
+For et program kan udføres skal det bruge en processor og en hukommelse, det vil sige en cpu med program countere og registre 
