@@ -65,7 +65,7 @@ Her reserveres hukommelse på **Heap** til fem integers.
 
 Hvis en integer fylder 4 bytes, reserveres:
 
-$$5⋅4=20\text{ bytes}$$
+$$5*4=20\text{ bytes}$$
 
 `malloc()` returnerer adressen til det reserverede hukommelsesområde.
 Denne adresse gemmes i pointeren `values` på Stack.
@@ -88,6 +88,7 @@ PCB'en gør det muligt for operativsystemet at stoppe en proces og senere forts�
 ![[02.1-Process-Management.pdf#page=6]]
 
 ### Queue
+For mere info omkring states se [[Process state]]. 
 #### Ready Queue
 En **Ready Queue** indeholder processer, der er klar til at blive udført, men venter på CPU-tid.
 
@@ -100,7 +101,7 @@ Operativsystemets **scheduler** bestemmer, hvilken proces der skal have CPU'en.
 
 Når en proces får CPU-tid, skifter den fra:
 
-**Ready til Running**
+**Ready til Running** 
 #### Wait Queue
 En **Wait Queue** indeholder processer, der venter på en bestemt hændelse, før de kan fortsætte.
 
