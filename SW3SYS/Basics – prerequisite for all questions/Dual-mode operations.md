@@ -14,3 +14,5 @@ Dette kan ses i slidet under.
 ![[12.1-Linux-Device-Drivers.pdf#page=4]]
 
 Derfor er POSIX funktioner også dyrere end almindinlige funktioner fordi de indeholder skift mellem de to spaces.
+
+> [!Multimode er samme princip som Dual-mode, her har systemet bare flere niveauer end 2 niveauer]
