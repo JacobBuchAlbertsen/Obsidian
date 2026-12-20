@@ -1,4 +1,5 @@
 # Bash
+Bash - Bourne Again Shell
 ![[01.2 - Introduction to Operating Systems.pdf#page=19]]
 ![[01.2 - Introduction to Operating Systems.pdf#page=20]]
 ![[01.2 - Introduction to Operating Systems.pdf#page=21]]
