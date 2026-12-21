@@ -10,13 +10,16 @@ En første orden funktion arbejder kun med data.
 Førsteorden: square tager kun data (et heltal) og returnerer data.
 ```cpp
 //First order: takes only data
-int square(int x) { return x * X; }
+int square(int x) { return x * x; }
 ```
 
 ### Higher order funktion
 En higher order funktion arbejder med både data og andre funktioner som input. 
 
 En higher-order funktion er altså en funktion, der tager en funktion som argument, returnerer en funktion, eller begge dele.
+
+Som ses i diagrammet under tager en higher order funktion også en funktion med. Denne illustration tager udgangspunk i eksemplerne for førsteordens og andenordens. 
+![[03.1-SW3SYS-Higher-Order-Programming-1.pdf#page=7]]
 
 **Eksempel fra slide**
 - For all predicates P, if P holds for all mortals, then P holds for Socrates
