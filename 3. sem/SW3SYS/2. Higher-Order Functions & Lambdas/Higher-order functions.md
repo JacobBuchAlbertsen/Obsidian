@@ -50,9 +50,7 @@ Tredjeorden: metaApply tager map (som selv tager en funktion) samt square og tal
 ```cpp
 // Third-order: Takes function that itself takes a function
 std::vector<int>
-metaApply(std::function<std::vector<int>
-			(std::function<int(int)>,
-			std::vector<int>&)> secondOrderFunc,
+			metaApply(std::function<std::vector<int>(std::function<int(int)>,                  std::vector<int>&)> secondOrderFunc,
 			std::function<int(int)> firstOrderFunc,
 			std::vector<int>& numbers) {
 	return secondOrderFunc(firstOrderFunc, numbers);
@@ -64,5 +62,22 @@ void third_order_example() {
 	squared_numbers = metaApply(map, square, numbers);
 	for (int squared_number : squared_numbers)
 		cout << "squared: " << squared_number << endl;  
+}
+```
+
+```cpp
+// Første orden
+int add(int a, int b) {
+    return a + b;
+}
+
+// Anden orden
+int calculate(function<int(int, int)> operation) {
+    return operation(5, 3);
+}
+
+// Tredje orden
+int execute(function<int(function<int(int, int)>)> func) {
+    return func(add);
 }
 ```
