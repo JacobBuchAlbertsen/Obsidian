@@ -22,13 +22,3 @@ Clone this repository using Git, or download it as a ZIP file from GitHub.
 3. Navigate to the downloaded repository folder.
 4. Open the folder to access all notes.
 
-## Recommended Plugins
-
-Some notes may use features provided by Obsidian community plugins.
-
-- **Obsidian Git:** Synchronize notes with GitHub.
-- **Folder Notes:** Create overview notes for individual folders.
-
-Install plugins through:
-
-`Settings → Community plugins → Browse`
