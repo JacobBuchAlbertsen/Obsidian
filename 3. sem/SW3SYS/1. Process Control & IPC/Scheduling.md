@@ -1,5 +1,5 @@
 # Scheduling
-Idéen er at holde CPU'en optaget. Når en proces venter på I/O, vælger CPU-scheduleren en ny proces fra ready-køen CPU-I/O burst cycle
+Idéen er at holde CPU'en optaget. Når en proces venter på I/O, vælger CPU-scheduleren en ny proces fra ready-køen CPU-I/O burst cycle. Se også [[Scheduling algorithms & criteria]].
 ![[03.2b-cpu-scheduling-1.pdf#page=2]]
 ![[03.2b-cpu-scheduling-1.pdf#page=3]]
 ![[03.2b-cpu-scheduling-1.pdf#page=4]]
